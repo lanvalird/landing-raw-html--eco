@@ -1,0 +1,59 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f8fdf8;
+  color: #1b1b1b;
+  animation: fadeIn 1s ease-in-out;
+}
+
+a {
+  color: #2e8b57;
+  text-decoration: none;
+}
+
+.btn {
+  padding: 0.5rem 1rem;
+  border: 0;
+  border-radius: 1rem;
+}
+
+header {
+  padding: 1rem 1.75rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1b1b1b;
+}
+
+.logo {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+}
+
+.login-btn {
+  background-color: #3d3d3d;
+  color: #ececec;
+}
+
+.action-button {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.action-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(46, 139, 87, 0.4);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

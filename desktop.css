@@ -1,0 +1,28 @@
+@media (min-width: 1366px) {
+  main {
+    padding: 1rem 2rem;
+  }
+
+  .hero {
+    padding: 0;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .hero > div {
+    align-items: normal;
+  }
+
+  .hero-content {
+    text-align: left;
+  }
+
+  .title {
+    font-size: 4.5rem;
+  }
+
+  .image-placeholder {
+    min-width: 400px;
+    margin: 0;
+  }
+}
